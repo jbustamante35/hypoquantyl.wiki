@@ -1,1 +1,1 @@
-This could be the Tutorial section? Figure out how to link this to the **Home** page
+This could be the Tutorial section? Figure out how to link this to the **[Home](https://github.com/jbustamante35/hypoquantyl/wiki)** page
