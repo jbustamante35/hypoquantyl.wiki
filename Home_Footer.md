@@ -1,1 +1,0 @@
-this is what a footer looks like
